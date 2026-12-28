@@ -23,12 +23,7 @@ header {
     background-color: white;
     z-index: 1000;
 
-
-
 }
-
-
-
 
 .logo img {
 
@@ -36,47 +31,31 @@ header {
 
 }
 
-
-
-
-
-
-
 .nav-bar a {
 
     padding: 15px;
-    margin:0 20px;
+    margin: 0 20px;
     color: rgb(63, 64, 61);
     font-size: 16px;
     font-weight: bold;
     text-decoration: none;
     transition: 1s ease;
     display: inline-block;
-    
+
 
 
 
 }
 
-.nav-bar a:hover
-
-{
+.nav-bar a:hover {
     transform: scale(1.1);
-    background-color:rgb(20, 144, 193);
+    background-color: rgb(20, 144, 193);
     border-radius: 10px;
     transition-duration: 0.5s;
     transition-timing-function: ease-out;
-
+    color: w
 }
-
-
-
-
-
-
 .click {
-
-
     font-size: 16px;
     background-color: rgb(11, 11, 162);
     color: white;
@@ -86,9 +65,9 @@ header {
     border: none;
 }
 
-.click:hover{
-      transform: scale(1.1);
-    background-color:rgb(10, 7, 188);
+.click:hover {
+    transform: scale(1.1);
+    background-color: rgb(10, 7, 188);
     border-radius: 10px;
     transition-duration: 0.5s;
     transition-timing-function: ease-out;
@@ -157,6 +136,11 @@ header {
 
 }
 
+.hero:hover{
+    background-color: rgb(168, 214, 232);
+    border-radius: 10px;
+}
+
 .hero img {
 
     height: auto;
@@ -174,6 +158,8 @@ header {
 
 }
 
+
+
 .hero h1 {
     line-height: 1.5;
     margin-bottom: 20px;
@@ -181,6 +167,16 @@ header {
     font-size: 45px;
     font-weight: bold;
     color: rgb(0, 0, 0);
+
+}
+
+.hero h1:hover{
+    color:rgb(63, 1, 82);
+    transform: translateY(-6px) scale(1.08); 
+    transition: all 0.3s ease-in-out;
+    transition-duration: 0.5s;
+    /* background-color: rgb(163, 10, 10); */
+
 
 }
 
@@ -192,7 +188,19 @@ header {
 
 .hero-img {
     width: 40%;
+    border:none;
 }
+
+
+.hero-img:hover{
+    transform: translate(-20px,20px) scale(1.08); 
+    transition: all 0.5s ease;
+    transition-duration: 1s;
+    transition-timing-function: ease;
+    transition-delay: 0.1s;
+}
+
+
 
 .hero button {
     width: 200px;
@@ -205,6 +213,17 @@ header {
     border-radius: 10px;
 }
 
+
+
+.hero button:hover {
+
+    transform: translateX(8px);
+    background-color: rgb(7, 6, 53);
+    border-radius: 9999px;
+    transition-duration: 0.5s;
+    transition-timing-function: ease-out;}
+
+
 @media(max-width:768px) {
     .hero {
         flex-direction: column;
@@ -216,6 +235,8 @@ header {
 
     .hero-img {
         width: 100%;
+        
+
     }
 }
 
@@ -228,8 +249,7 @@ header {
 
 #features {
     height: 100px;
-    background-color: rgb(245, 245, 243);
-
+    background-color: rgb(181, 238, 254);
     align-items: center;
     text-align: center;
     display: flex;
@@ -238,10 +258,40 @@ header {
     padding: 70px 7%;
 }
 
-.feature h2 {
+#features:hover {
+    background-color: rgb(174, 215, 231);
+    border-radius: 10px;
+    
+}
+   
 
+
+     
+   
+
+
+
+
+
+
+
+
+
+
+.feature h2 {
     font-size: 20px;
     color: blueviolet;
+}
+
+.feature h2:hover {
+    transform: scale(1.7);
+    color: rgb(42, 15, 42);
+    transition-duration: 0.9s;
+    transition-timing-function: ease;
+    margin-bottom: 10px;
+  
+
+
 }
 
 
@@ -379,11 +429,6 @@ a {
     padding: 20px;
 }
 
-.option-why h2:hover
-{
-    transform:scale(0.3s);
-    color:rgb(62, 5, 62);
-}
 
 .container-cards {
     display: flex;
@@ -400,14 +445,13 @@ a {
 
 }
 
-.option-card:hover
-{
+.option-card:hover {
     transition-duration: 0.5s;
-   transform: scale(1.3);
-   background-color: rgb(245, 201, 194);
+    transform: scale(1.3);
+    background-color: rgb(245, 201, 194);
 
-    
-    
+
+
 }
 
 .option-card h3 {
@@ -462,7 +506,7 @@ a {
 span {
 
     color: white;
-   
+
 
 
 
@@ -519,32 +563,34 @@ select {
 }
 
 /* contact close */
-@media(max-width: 768px)
-{
+@media(max-width: 768px) {
 
-.contact-card {
-    
-    flex-direction: column;
-}
+    .contact-card {
 
-.right-card{
-   
-    width: 100%;
-    height: auto;
-    padding: 20px 3%;
-   
-}
-.left-card{
-    width: 100%;
-     line-height: 1.5;
-}
-.form-container {
-    display: flex;
-    flex-direction: column;
-}
-.contact{
-    padding: 50px 3%;
-}
+        flex-direction: column;
+    }
+
+    .right-card {
+
+        width: 100%;
+        height: auto;
+        padding: 20px 3%;
+
+    }
+
+    .left-card {
+        width: 100%;
+        line-height: 1.5;
+    }
+
+    .form-container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact {
+        padding: 50px 3%;
+    }
 
 
 }
@@ -552,7 +598,7 @@ select {
 .last {
     background-color: rgb(23, 24, 43);
     padding: 70px 5%;
-   
+
 
 }
 
@@ -564,9 +610,9 @@ select {
 
 
     display: grid;
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 50px;
-    
+
 
 
 
@@ -646,8 +692,8 @@ select {
 
     border-top: 1px solid rgb(243, 248, 243);
     padding-top: 10px;
-   
-   
+
+
 
 
 
@@ -666,13 +712,12 @@ select {
 
 }
 
-@media(max-width:768px) 
-{
-    .container-footer{
-       
+@media(max-width:768px) {
+    .container-footer {
+
         flex-direction: column;
     }
-    
+
 
 
 
